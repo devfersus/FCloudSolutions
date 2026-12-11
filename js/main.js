@@ -185,7 +185,7 @@ function initWhatsAppWidget() {
   var chatLink  = document.getElementById('wa-chat-link');
   if (!widget || !toggleBtn || !panel) return;
 
-  var WA_NUMBER  = '51999999999';
+  var WA_NUMBER  = '51992315829';
   var WA_MESSAGE = encodeURIComponent('¡Hola! Me gustaría saber más sobre sus servicios web.');
 
   /* Configurar el enlace de chat */
@@ -294,7 +294,7 @@ function initHeroForm() {
   var btn   = document.getElementById('heroWaBtn');
   if (!input || !btn) return;
 
-  var BASE = 'https://wa.me/51999999999?text=';
+  var BASE = 'https://wa.me/51992315829?text=';
 
   function buildUrl() {
     var name = input.value.trim();
